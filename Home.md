@@ -1,8 +1,8 @@
-# What is Atomic Framework
-
 <p align="center">
-  <img width="640" height="320" src="https://github.com/user-attachments/assets/5477583a-4b4c-49af-bf51-e2aafb0db45b" />
+  <img src="https://github.com/user-attachments/assets/0ea75fe0-4dc7-4da9-b34b-3d70677faedc" />
 </p>
+
+# What is Atomic Framework
 
 Atomic is a Garry’s Mod framework that finally brings order to Lua-based addon development.
 It introduces real modularity, proper dependency handling, isolated namespaces, and a predictable load process - basically all the shit the GMod devs never bothered to implement.
